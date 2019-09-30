@@ -37,8 +37,8 @@ Se você chegou até aqui, saiba que o pacote de listas de símbolos e abreviatu
 
 ## Editores de texto para LaTeX
 
-**Multiplataforma:** recomendo o [TeXStudio](https://www.texstudio.org/).
-**Usuários sabichões:** recomendo o [Visual Studio Code](https://code.visualstudio.com/) com o pacote [LaTeX-Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop).
-_**Power users:**_ criem um Makefile e não sofram mais com IDEs que não compilam seu projeto direito.
+* **Multiplataforma:** recomendo o [TeXStudio](https://www.texstudio.org/).
+* **Usuários sabichões:** recomendo o [Visual Studio Code](https://code.visualstudio.com/) com o pacote [LaTeX-Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop).
+* _**Power users:**_ criem um Makefile e não sofram mais com IDEs que não compilam seu projeto direito.
 
 **Motivos:** é importantíssimo poder personalizar a compilação do documento. Muitos editores possuem um botão de "Compilar" que delega a compilação a alguma ferramenta (e.g. latexmk ou rubber) que simplesmente não realiza o processo corretamente. Os editores supracitados permitem que isso seja feito.
