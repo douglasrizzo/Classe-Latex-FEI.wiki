@@ -37,8 +37,6 @@ Se você chegou até aqui, saiba que o pacote de listas de símbolos e abreviatu
 
 ## Editores de texto para LaTeX
 
-* **Multiplataforma:** recomendo o [TeXStudio](https://www.texstudio.org/).
-* **Usuários sabichões:** recomendo o [Visual Studio Code](https://code.visualstudio.com/) com o pacote [LaTeX-Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop).
-* _**Power users:**_ criem um Makefile e não sofram mais com IDEs que não compilam seu projeto direito.
+A classe da FEI segue alguns passos específicos para a compilação de um documento completo. Existem editores de texto que automatizam estes passos erroneamente ou que são difíceis para configurar. Minha recomendação é usar o [TeXStudio](https://www.texstudio.org/), um editor multiplataforma. Aprenda a configurá-lo [aqui](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki/Configurando-o-TeXStudio-para-compilar-documentos-que-usam-a-classe-LaTeX-da-FEI).
 
-**Motivos:** é importantíssimo poder personalizar a compilação do documento. Muitos editores possuem um botão de "Compilar" que delega a compilação a alguma ferramenta (e.g. latexmk ou rubber) que simplesmente não realiza o processo corretamente. Os editores supracitados permitem que isso seja feito.
+Também é possível usar um editor de textos qualquer, como o vim, gedit, bloco de notas ou [Visual Studio Code](https://code.visualstudio.com/) e compilar o documento pelo terminal, usando um Makefile (exemplo [aqui](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki/Exemplo-de-Makefile-para-compilar-um-documento)) ou o programa latexmk (exemplo de como configurar o latexmk [aqui](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki/Compilando-a-classe-da-FEI-com-o-latexmk)).
