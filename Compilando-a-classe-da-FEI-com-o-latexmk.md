@@ -1,1 +1,0 @@
-Baixe o zip da classe da FEI [neste link](https://github.com/douglasrizzo/Classe-Latex-FEI/releases/latest) e copie o arquivo `.latexmkrc` para o diretório do seu documento. Esse arquivo informa ao `latexmk` como o documento deve ser configurado.
