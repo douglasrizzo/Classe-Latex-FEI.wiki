@@ -1,4 +1,4 @@
-Se possível, [configure o `latexmk`](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki/Compilando-a-classe-da-FEI-com-o-latexmk) para compilar seu documento utilizando a classe da FEI e, em seguida, configure o TeXStudio para utilizar o `latexmk` como compilador padrão.
+Se possível, [configure o `latexmk`](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki/Configurando-o-latexmk-para-compilar-a-seu-trabalho-com-a-classe-da-FEI) para compilar seu documento utilizando a classe da FEI e, em seguida, configure o TeXStudio para utilizar o `latexmk` como compilador padrão.
 
 Entre em _Options > Configure TeXstudio > Build_ e mude a opção _Default Compiler_ para _Latexmk_.
 
