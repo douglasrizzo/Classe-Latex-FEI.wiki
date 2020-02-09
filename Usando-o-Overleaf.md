@@ -1,1 +1,1 @@
-Baixe o zip da classe da FEI [neste link](https://github.com/douglasrizzo/Classe-Latex-FEI/releases/latest) e faça upload dos arquivos `fei.cls`, `fei-template.tex` e `.latexmkrc` para um projeto do Overleaf.
+Baixe o zip da classe da FEI [neste link](https://github.com/douglasrizzo/Classe-Latex-FEI/releases/latest), faça upload dos arquivos `fei.cls`, `fei-template.tex` e `.latexmkrc` para um projeto do Overleaf e utilize o arquivo `fei-template.tex` como ponto de partida para seu documento. É possível mudar o nome do arquivo, _e.g._ para `documento.tex`.
