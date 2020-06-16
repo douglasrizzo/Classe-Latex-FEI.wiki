@@ -1,6 +1,10 @@
 # FAQ para usuários
 
-Primeiramente, a FEI possui uma classe LaTeX para formatação dos trabalhos. Ela foi feita com a ajuda das bibliotecárias e consultando as correções de diversos trabalhos acadêmicos. Apesar do índice de rejeições de trabalhos devido a formatação ter caído consideravelmente com o uso da classe, **ela não é oficial**, ou seja, não há um acordo que faça com que trabalhos que usam a classe da FEI sejam aceitos automaticamente na biblioteca. Mesmo usando a classe, é preciso tomar alguns cuidados com relação a como o trabalho é escrito. A maioria desses cuidados são mencionados no [manual da classe](http://mirrors.ctan.org/macros/latex/contrib/fei/fei.pdf).
+## Aviso aos transeuntes
+
+A classe LaTeX da FEI **não é uma criação oficial da instituição**. Ela foi criada de forma independente por um aluno de pós-graduação que teve a infelicidade de querer aprender LaTeX ao mesmo tempo em que fazia seu mestrado. Utilizar a classe da FEI não garante a aceitação automática do trabalho pela biblioteca. Mesmo usando a classe, é preciso tomar alguns cuidados com relação a como o trabalho é escrito. A maioria desses cuidados são mencionados no [manual da classe](http://mirrors.ctan.org/macros/latex/contrib/fei/fei.pdf).
+
+Apesar disso, a classe foi feita com a ajuda das bibliotecárias da instituição e consultando as correções de diversos trabalhos acadêmicos, o que resultou num índice de rejeição de trabalhos (devido a problemas de formatação) reduzido.
 
 ## Instalando o LaTeX
 
