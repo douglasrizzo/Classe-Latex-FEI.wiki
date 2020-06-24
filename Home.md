@@ -1,46 +1,147 @@
 # FAQ para usuários
 
-## Aviso aos transeuntes
+<!-- TOC -->
 
-A classe LaTeX da FEI **não é uma criação oficial da instituição**. Ela foi criada de forma independente por um aluno de pós-graduação que teve a infelicidade de querer aprender LaTeX ao mesmo tempo em que fazia seu mestrado. Utilizar a classe da FEI não garante a aceitação automática do trabalho pela biblioteca. Mesmo usando a classe, é preciso tomar alguns cuidados com relação a como o trabalho é escrito. A maioria desses cuidados são mencionados no [manual da classe](http://mirrors.ctan.org/macros/latex/contrib/fei/fei.pdf).
+- [FAQ para usuários](#faq-para-usuários)
+    - [Quem fez a classe da FEI?](#quem-fez-a-classe-da-fei)
+    - [A instituição tem algo a ver com o projeto?](#a-instituição-tem-algo-a-ver-com-o-projeto)
+    - [Eu usei a classe da FEI. Meu trabalho será aprovado?](#eu-usei-a-classe-da-fei-meu-trabalho-será-aprovado)
+    - [O que é LaTeX?](#o-que-é-latex)
+    - [Como instalo LaTeX?](#como-instalo-latex)
+    - [Como aprendo a programar em LaTeX?](#como-aprendo-a-programar-em-latex)
+    - [Instalei o LaTeX. Como uso a classe da FEI?](#instalei-o-latex-como-uso-a-classe-da-fei)
+        - [Instalando pelo gerenciador de pacotes do LaTeX](#instalando-pelo-gerenciador-de-pacotes-do-latex)
+        - [Instalando manualmente](#instalando-manualmente)
+        - [Depois de instalada...](#depois-de-instalada)
+    - [Tenho dúvidas sobre LaTeX. Onde posso resolvê-las?](#tenho-dúvidas-sobre-latex-onde-posso-resolvê-las)
+    - [Sei LaTeX, mas não sei usar a classe da FEI. Você me ajuda?](#sei-latex-mas-não-sei-usar-a-classe-da-fei-você-me-ajuda)
+    - [Não sei porque a classe formata essa coisa específica desse jeito. Você pode alterar?](#não-sei-porque-a-classe-formata-essa-coisa-específica-desse-jeito-você-pode-alterar)
+    - [Mas eu posso alterar?](#mas-eu-posso-alterar)
+    - [A alteração que eu fiz é útil. Posso compartilhar?](#a-alteração-que-eu-fiz-é-útil-posso-compartilhar)
+    - [Não consigo gerar citações/referências, o que faço?](#não-consigo-gerar-citaçõesreferências-o-que-faço)
+    - [Consigo gerar citações e referências, mas não sei quais comandos usar. O que faço?](#consigo-gerar-citações-e-referências-mas-não-sei-quais-comandos-usar-o-que-faço)
+    - [Não consigo referenciar algo desse jeito específico que somente eu necessito e mais ninguém. O que faço?](#não-consigo-referenciar-algo-desse-jeito-específico-que-somente-eu-necessito-e-mais-ninguém-o-que-faço)
+    - [Minhas referências estão erradas/mal formatadas. O que faço?](#minhas-referências-estão-erradasmal-formatadas-o-que-faço)
+    - [Meu documento não compila, falta uma coisa chamada perl.exe. O que faço?](#meu-documento-não-compila-falta-uma-coisa-chamada-perlexe-o-que-faço)
+    - [Qual editor de texto devo usar?](#qual-editor-de-texto-devo-usar)
+    - [Qual editor de texto devo usar *realmente*?](#qual-editor-de-texto-devo-usar-realmente)
+    - [Seção para a qual eu envio alunos que pedem para eu fazer o trabalho deles, para eles](#seção-para-a-qual-eu-envio-alunos-que-pedem-para-eu-fazer-o-trabalho-deles-para-eles)
 
-Apesar disso, a classe foi feita com a ajuda das bibliotecárias da instituição e consultando as correções de diversos trabalhos acadêmicos, o que resultou num índice de rejeição de trabalhos (devido a problemas de formatação) reduzido.
+<!-- /TOC -->
 
-## Instalando o LaTeX
+## Quem fez a classe da FEI?
+
+Eu, um aluno de pós-graduação. Antes de mim, um aluno chamado Leronardo Anjoletto. Que Deus o tenha.
+
+## A instituição tem algo a ver com o projeto?
+
+Não. A classe não é um material oficial da instituição, mas a biblioteca está ciente que ela existe, auxiliou na sua criação tirando dúvidas e, atualmente, a classe alcançou um nível de maturidade no qual ela preenche todos os requisitos necessários para produzir um trabalho acadêmico de qualidade.
+
+## Eu usei a classe da FEI. Meu trabalho será aprovado?
+
+Não necessariamente. Utilizar a classe da FEI não garante a aceitação automática do trabalho pela biblioteca. Mesmo usando a classe, é preciso tomar alguns cuidados com relação a como o trabalho é escrito. A maioria desses cuidados são mencionados no [manual da classe](http://mirrors.ctan.org/macros/latex/contrib/fei/fei.pdf).
+
+## O que é LaTeX?
+
+https://pt.wikipedia.org/wiki/LaTeX
+
+## Como instalo LaTeX?
 
 * No Windows: [MikTeX](https://miktex.org/)
 * No Mac: [MacTeX](https://www.tug.org/mactex/)
 * No Linux: TeX Live (eu recomendo o uso deste [instalador via internet](https://tug.org/texlive/acquire-netinstall.html))
 
-### Encontrando a classe da FEI após instalar o LaTeX
+## Como aprendo a programar em LaTeX?
 
-**Usuários de Windows/Mac:** o gerenciador de pacotes do MikTeX chama-se Package Manager. No MacTeX, ele se chama TeX Live Utility. Abram este programa, procurem pela classe da FEI (chamada fei) e instalem-na.
+https://en.wikibooks.org/wiki/LaTeX
 
-**Usuários de Linux:** não instalem o TeX Live pelos repositórios oficiais da sua distribuição (i.e. usando `apt-get`, `yum`, `pacman` ou afins), pois estas versões não permitem que os pacotes sejam atualizados individualmente. Usuários de Ubuntu e derivados, usem [este script](https://github.com/scottkosty/install-tl-ubuntu) que instala o TeX Live direto dos mirrors do CTAN. Depois, encontrem o aplicativo TeX Live Manager no seu computador (nos menus do sistema ou através do comando sudo tlmgr --gui) e instalem a classe da FEI e suas dependências por ali. Usuários de outras distribuições, vejam a recomendação do instalador via internet acima.
+## Instalei o LaTeX. Como uso a classe da FEI?
 
-Depois de instalada a classe da FEI, um template é disponibilizado na página do [CTAN](http://mirrors.ctan.org/macros/latex/contrib/fei/fei-template.tex) (para a versão estável da classe) ou no [GitHub](https://github.com/douglasrizzo/Classe-Latex-FEI/blob/master/fei-template.tex) (para a versão mais recente). Esse template deve ajudar a todos a iniciarem seus trabalhos.
+Primeiro, você precisa tê-la no seu computador.
 
-## Dúvidas gerais
+### Instalando pelo gerenciador de pacotes do LaTeX
 
-Em caso de dúvidas de LaTeX, a [wiki de LaTeX no WikiBooks](https://en.wikibooks.org/wiki/LaTeX) é uma ótima referência para comandos gerais (alíneas, figuras, equações, tabelas etc).
-Em caso de super-dúvidas de LaTeX, procure no [TeX StackExchange](https://tex.stackexchange.com/). Sua pergunta pode já ter sido feita (e respondida) por outro guerreiro que trilhou o mesmo caminho.
-Em caso de dúvidas sobre as normas de formatação da biblioteca, consulte os [guias de formatação da faculdade](https://portal.fei.edu.br/Pagina/biblioteca).
+- **Usuários de Windows/Mac:** o gerenciador de pacotes do MikTeX chama-se Package Manager. No MacTeX, ele se chama TeX Live Utility. Abra este programa, procure pela classe da FEI (chamada fei) e instale-na.
 
-## Dúvidas com relação ao uso da classe da FEI
+- **Usuários de Linux:** se você instalou o LaTeX pelos repositórios oficiais da sua distribuição (i.e. usando `apt-get`, `yum`, `pacman` ou afins), este método não vai funcionar. Na verdade, é provável que sua versão do LaTeX esteja desatualizada, então recomendo instalar usando o método descrito anteriormente na página.
 
-Primeiro, [consulte o manual](http://mirrors.ctan.org/macros/latex/contrib/fei/fei.pdf). Ele cobre muitas coisas, é maior que minha própria dissertação. Caso isso não resolva o problema, você pode tentar perguntar no [Google Groups](https://groups.google.com/forum/#!forum/grupo-latex-fei) ou mandar um e-mail para mim. Os issues do GitHub são reservados para reportar problemas na classe.
+  Caso contrário, encontre o aplicativo TeX Live Manager no seu computador (nos menus do sistema ou através do comando sudo tlmgr --gui) e instale a classe da FEI e suas dependências por ali.
 
-## Dúvidas relacionadas a citações e referências
+### Instalando manualmente
 
-**A classe da FEI não usa BibTeX.** Ela usa uma ferramenta parecida, mas mais poderosa, chamada [Biber](http://biblatex-biber.sourceforge.net/). Essa dica deve resolver a maioria dos problemas.
-Para exemplos de comandos de citações disponíveis (`\cite`, `\textcite`, `\apud`, `\textapud` etc), consulte a documentação do [biblatex-abnt](https://www.ctan.org/pkg/biblatex-abnt), o pacote usado pela classe da FEI para formatar citações e referências de acordo com as normas da ABNT. 
+Baixe o zip da versão mais recente da classe [neste link](https://github.com/douglasrizzo/Classe-Latex-FEI/releases/latest) e copie o arquivo `fei.cls` para o diretório onde escreverá seu trabalho.
 
-## Dúvidas relacionadas ao uso de listas de símbolos, abreviaturas e índice remissivo
+### Depois de instalada...
 
-Se você chegou até aqui, saiba que o pacote de listas de símbolos e abreviaturas chama-se glossaries e ele possui como dependência a linguagem Perl (que não vem instalada por padrão no Windows e precisa ser baixada [aqui](http://strawberryperl.com/)). O processo de compilação de um documento desses é diferente e muitos editores de LaTeX não realizam todos os passos automaticamente clicando-se na seta verde de Compilar. O que nos traz à próxima sessão.
+No mesmo zip mencionado anteriormente existe um template pronto para ser compilado utilizando a classe e alterado para os fins pessoais de cada um. O template também é disponibilizado no [CTAN](http://mirrors.ctan.org/macros/latex/contrib/fei/fei-template.tex).
 
-## Editores de texto para LaTeX
+## Tenho dúvidas sobre LaTeX. Onde posso resolvê-las?
 
-A classe da FEI segue alguns passos específicos para a compilação de um documento completo. Existem editores de texto que automatizam estes passos erroneamente ou que são difíceis para configurar. Minha recomendação é usar o [TeXStudio](https://www.texstudio.org/), um editor multiplataforma. Aprenda a configurá-lo [aqui](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki/Configurando-o-TeXStudio-para-compilar-documentos-que-usam-a-classe-LaTeX-da-FEI).
+Para comandos gerais: https://en.wikibooks.org/wiki/LaTeX.
 
-Também é possível usar um editor de textos qualquer, como o vim, gedit, bloco de notas ou [Visual Studio Code](https://code.visualstudio.com/) e compilar o documento pelo terminal, usando um Makefile (exemplo [aqui](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki/Exemplo-de-Makefile-para-compilar-um-documento)) ou o programa latexmk (exemplo de como configurar o latexmk [aqui](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki/Compilando-a-classe-da-FEI-com-o-latexmk)).
+Para dúvidas extremamente específicas: [TeX StackExchange](https://tex.stackexchange.com/). Primeiro pesquise para ver se sua pergunta já não foi feita.
+
+## Sei LaTeX, mas não sei usar a classe da FEI. Você me ajuda?
+
+Primeiro, [consulte o manual](http://mirrors.ctan.org/macros/latex/contrib/fei/fei.pdf). Ele cobre todos os comandos disponibilizados pela classe, na ordem correta para se criar um trabalho acadêmico. Se você fizer uma pergunta que está respondida no manual, será apontado para o manual.
+
+Caso o manual não possua a solução, você pode tentar perguntar no [Google Groups](https://groups.google.com/forum/#!forum/grupo-latex-fei) ou mandar um e-mail para mim. Os issues do GitHub são reservados para reportar problemas na classe.
+
+## Não sei porque a classe formata essa coisa específica desse jeito. Você pode alterar?
+
+Se não está nos [guias de formatação da faculdade](https://portal.fei.edu.br/Pagina/biblioteca), provavelmente não.
+
+## Mas eu posso alterar?
+
+Sim. Você pode tentar criar novos comandos ou redefini-los dentro do seu próprio trabalho, ou alterar o conteúdo do arquivo `fei.cls` diretamente. Se você instalou a classe da FEI usando algum gerenciador de pacotes, vai precisar de uma cópia do arquivo `fei.cls` no seu diretório local. O arquivo `fei.dtx`, disponibilizado no GitHub, contém uma versão comentada do que cada comando faz.
+
+## A alteração que eu fiz é útil. Posso compartilhar?
+
+Se você quiser contribuir para o desenvolvimento da classe da FEI, a sugestão é fazer um fork do repositório, realizar suas alterações e criar um pull request para este repositório.
+
+Eu criei alguns testes que podem ser rodados através do comando `make tests`. Garanta que os testes passem, que os templates sejam compilados com sucesso e que o manual tenha sido atualizado de acordo para aumentar as chances da contribuição ser aceita.
+
+Antes de contribuir, cogite criar um `issue` para discutir a contribuição e garantir que você não execute trabalho em vão.
+
+## Não consigo gerar citações/referências, o que faço?
+
+O problema mais comum de todos os usuários é compilar seus trabalhos usando `bibtex`. A classe da FEI requer o uso do [`biber`](http://biblatex-biber.sourceforge.net/). Veja mais abaixo como configurar o TeXStudio para usar o `biber`.
+
+## Consigo gerar citações e referências, mas não sei quais comandos usar. O que faço?
+
+Para exemplos de comandos de citações disponíveis (`\cite`, `\textcite`, `\apud`, `\textapud` etc), consulte a documentação do [biblatex-abnt](https://www.ctan.org/pkg/biblatex-abnt), o pacote usado pela classe da FEI para formatar citações e referências de acordo com as normas da ABNT.
+
+## Não consigo referenciar algo desse jeito específico que somente eu necessito e mais ninguém. O que faço?
+
+Crie seu próprio comando de citação usando os comandos pré-definidos pelo [biblatex-abnt](https://www.ctan.org/pkg/biblatex-abnt).
+
+## Minhas referências estão erradas/mal formatadas. O que faço?
+
+Corrija seu arquivo `.bib`. Garanta que o nome de um mesmo autor apareça **exatamente da mesma forma** em todas as entradas no arquivo `bib`.
+
+## Meu documento não compila, falta uma coisa chamada perl.exe. O que faço?
+
+Primeiro, leia o manual. Depois, instale o Perl ([link para Windows](http://strawberryperl.com/)).
+
+## Qual editor de texto devo usar?
+
+[TeXStudio](https://www.texstudio.org/). Disponível para todos os sistemas operacionais. Aprenda a configurá-lo [aqui](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki/Configurando-o-TeXStudio-para-compilar-documentos-que-usam-a-classe-LaTeX-da-FEI).
+
+## Qual editor de texto devo usar *realmente*?
+
+Qualquer um, contanto que saiba configurá-lo. Atualmente, eu recomendo o [Visual Studio Code](https://code.visualstudio.com/) e a extensão LaTeX-Tools. Apenas tenha certeza que sabe compilar o documento usando o terminal. 
+
+* Exemplo de Makefile [aqui](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki/Exemplo-de-Makefile-para-compilar-um-documento)).
+* Exemplo usando o latexmk [aqui](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki/Compilando-a-classe-da-FEI-com-o-latexmk)).
+
+## Seção para a qual eu envio alunos que pedem para eu fazer o trabalho deles, para eles
+
+> Eu escrevi meu trabalho em Word, mas agora meu orientador quer que eu passe tudo para LaTeX por caprichos pessoais dele. Você me ajuda?
+
+> Eu escrevi meu trabalho em Word, mas fiz um trabalho horrível e agora estou cogitando passar tudo para LaTeX, na vã esperança de que tudo será melhor e meu trabalho será magicamente formatado, mesmo sem eu ter mudado minha atitude com relação à necessidade de ser metódico na formatação de meu trabalho. Você me ajuda?
+
+> Eu ouvi falar desse tal latécs que faz tudo sozinho, mas quando fui usar era muito complicado. Você me ajuda?
+
+> Eu negligenciei meu trabalho escrito por anos, tenho 3 dias para imprimir, encadernar e depositar e não consigo terminar. Minha mulher me deixou, eu bati meu carro e estou chorando no banheiro sem esperanças de me formar (desculpa coloquialmente chamada de *"[pulling a](https://www.urbandictionary.com/define.php?term=pull%20a) Piva"*). Você me ajuda?
+
+Não.
