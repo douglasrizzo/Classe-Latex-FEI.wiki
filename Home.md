@@ -25,6 +25,7 @@
     - [Meu documento não compila, falta uma coisa chamada perl.exe. O que faço?](#meu-documento-não-compila-falta-uma-coisa-chamada-perlexe-o-que-faço)
     - [Qual editor de texto devo usar?](#qual-editor-de-texto-devo-usar)
     - [Qual editor de texto devo usar *realmente*?](#qual-editor-de-texto-devo-usar-realmente)
+    - [Posso usar o Overleaf?](#posso-usar-o-overleaf)
     - [Seção para a qual eu envio alunos que pedem para eu fazer o trabalho deles, para eles](#seção-para-a-qual-eu-envio-alunos-que-pedem-para-eu-fazer-o-trabalho-deles-para-eles)
 
 <!-- /TOC -->
@@ -133,6 +134,12 @@ Qualquer um, contanto que saiba configurá-lo. Atualmente, eu recomendo o [Visua
 
 * Exemplo de Makefile [aqui](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki/Exemplo-de-Makefile-para-compilar-um-documento)).
 * Exemplo usando o latexmk [aqui](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki/Compilando-a-classe-da-FEI-com-o-latexmk)).
+
+## Posso usar o Overleaf?
+
+Sim. Para configurá-lo, baixe o zip da classe da FEI [neste link](https://github.com/douglasrizzo/Classe-Latex-FEI/releases/latest), faça upload dos arquivos `fei.cls`, `fei-template.tex` e `.latexmkrc` para um projeto do Overleaf e utilize o arquivo `fei-template.tex` como ponto de partida para seu documento. É possível mudar o nome do arquivo, _e.g._ para `documento.tex`
+
+Porém, esteja avisado que, se você fizer um trabalho de respeito (com muitas páginas e figuras), mais cedo ou mais tarde o Overleaf vai falhar-te e deixar-te na mão na hora que mais precisares.
 
 ## Seção para a qual eu envio alunos que pedem para eu fazer o trabalho deles, para eles
 
