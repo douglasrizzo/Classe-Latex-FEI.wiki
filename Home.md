@@ -54,7 +54,9 @@ https://pt.wikipedia.org/wiki/LaTeX
 
 ## Como aprendo a programar em LaTeX?
 
-https://en.wikibooks.org/wiki/LaTeX
+O site que eu consulto para comandos básicos do LaTeX: https://en.wikibooks.org/wiki/LaTeX
+
+Recentemente, o site do Overleaf anda com bons tutoriais: https://www.overleaf.com/learn/latex/Main_Page
 
 ## Instalei o LaTeX. Como uso a classe da FEI?
 
