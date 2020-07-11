@@ -100,7 +100,7 @@ Sim. Você pode tentar criar novos comandos ou redefini-los dentro do seu própr
 
 ## A alteração que eu fiz é útil. Posso compartilhar?
 
-Se você quiser contribuir para o desenvolvimento da classe da FEI, a sugestão é fazer um fork do repositório, realizar suas alterações e criar um pull request para este repositório.
+Contribuições para a classe da FEI podem ser feitas da mesma maneira que qualquer outro projeto no GitHub. Se você não sabe como, leia [isto](https://github.com/firstcontributions/first-contributions/blob/master/translations/README.pt_br.md).
 
 Eu criei alguns testes que podem ser rodados através do comando `make tests`. Garanta que os testes passem, que os templates sejam compilados com sucesso e que o manual tenha sido atualizado de acordo para aumentar as chances da contribuição ser aceita.
 
