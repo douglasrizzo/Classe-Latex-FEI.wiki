@@ -32,7 +32,7 @@
 
 ## Quem fez a classe da FEI?
 
-Eu, um aluno de pós-graduação. Antes de mim, um aluno chamado Leronardo Anjoletto. Que Deus o tenha.
+Eu, um aluno de pós-graduação. Antes de mim, um aluno chamado Leonardo Anjoletto. Que Deus o tenha.
 
 ## A instituição tem algo a ver com o projeto?
 
