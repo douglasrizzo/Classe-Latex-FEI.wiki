@@ -1,15 +1,3 @@
-<!-- TOC -->
-
-- [Manualmente, pelo terminal](#manualmente-pelo-terminal)
-- [Utilizando um Makefile](#utilizando-um-makefile)
-- [Utilizando o latexmk](#utilizando-o-latexmk)
-- [Utilizando o TeXStudio](#utilizando-o-texstudio)
-  - [Com latexmk](#com-latexmk)
-  - [Sem o latexmk](#sem-o-latexmk)
-- [Outras opções](#outras-opções)
-
-<!-- /TOC -->
-
 A classe da FEI permite aos seus usuários criar documentos com diversos recursos textuais que enriquecem a qualidade do trabalho final. Muitos desses recursos são apenas configurados pela classe da FEI, mas são gerados por outros programas.
 
 * Citações e referências bibliográfica: pacote _biblatex-abnt_ e o programa `biber`;
@@ -26,6 +14,18 @@ Essa página lista algumas opções que os usuários têm para compilar seus tra
 **Aviso:** se certifique que os programas mencionados na seção que você vai seguir estejam instalados no seu computador, *e.g.* você optou por utilizar o `latexmk` ou o `make`, certifique-se que eles estejam instalados no seu computador. O mesmo vale para `makeglossaries`, `texindy` etc.
 
 ---
+
+<!-- TOC -->
+
+- [Manualmente, pelo terminal](#manualmente-pelo-terminal)
+- [Utilizando um Makefile](#utilizando-um-makefile)
+- [Utilizando o latexmk](#utilizando-o-latexmk)
+- [Utilizando o TeXStudio](#utilizando-o-texstudio)
+  - [Com latexmk](#com-latexmk)
+  - [Sem o latexmk](#sem-o-latexmk)
+- [Outras opções](#outras-opções)
+
+<!-- /TOC -->
 
 # Manualmente, pelo terminal
 
