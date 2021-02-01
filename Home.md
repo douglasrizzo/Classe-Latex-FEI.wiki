@@ -27,13 +27,15 @@
   - [Qual editor de texto devo usar *realmente*?](#qual-editor-de-texto-devo-usar-realmente)
   - [Posso usar o Overleaf?](#posso-usar-o-overleaf)
   - [Antes o Overleaf funcionava e agora não funciona mais. O que aconteceu?](#antes-o-overleaf-funcionava-e-agora-não-funciona-mais-o-que-aconteceu)
+  - [Oi, tudo bem?](#oi-tudo-bem)
+  - [Oi, posso fazer uma pergunta?](#oi-posso-fazer-uma-pergunta)
   - [Seção para a qual eu envio alunos que pedem para eu fazer o trabalho deles, para eles](#seção-para-a-qual-eu-envio-alunos-que-pedem-para-eu-fazer-o-trabalho-deles-para-eles)
 
 <!-- /TOC -->
 
 ## Quem fez a classe da FEI?
 
-Eu, um aluno de pós-graduação. Antes de mim, um aluno chamado Leonardo Anjoletto. Que Deus o tenha.
+Eu, durante meu mestrado e doutorado. Antes de mim, um aluno chamado Leonardo Anjoletto. Que Deus o tenha.
 
 ## A instituição tem algo a ver com o projeto?
 
@@ -142,6 +144,14 @@ Sim. Para configurá-lo, baixe o zip da classe da FEI [neste link](https://githu
 ## Antes o Overleaf funcionava e agora não funciona mais. O que aconteceu?
 
 O site do Overleaf se recusa a compilar trabalhos que demoram muito tempo para compilar, ou exibir trabalhos com muitas páginas e muitas figuras. Não existe solução para isso.
+
+## Oi, tudo bem?
+
+https://www.nohello.com/
+
+## Oi, posso fazer uma pergunta?
+
+https://dontasktoask.com/
 
 ## Seção para a qual eu envio alunos que pedem para eu fazer o trabalho deles, para eles
 
