@@ -29,7 +29,7 @@ Essa página lista algumas opções que os usuários têm para compilar seus tra
 
 # Manualmente, pelo terminal
 
-Supondo que seu arquivo se chama `documento.tex`, use os seguinte comandos no seu terminal. Preste atenção nos comentários:
+Supondo que seu arquivo se chama `documento.tex`, use os seguintes comandos no seu terminal. Preste atenção nos comentários:
 
 ```shell
 pdflatex -recorder -interaction=nonstopmode $documento.tex
