@@ -132,8 +132,8 @@ Primeiro, leia o manual. Depois, instale o Perl ([link para Windows](http://stra
 
 Qualquer um, contanto que saiba configurá-lo. Atualmente, eu recomendo o [Visual Studio Code](https://code.visualstudio.com/) e a extensão LaTeX-Tools. Apenas tenha certeza que sabe compilar o documento usando o terminal. 
 
-* Exemplo de Makefile [aqui](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki/Exemplo-de-Makefile-para-compilar-um-documento)).
-* Exemplo usando o latexmk [aqui](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki/Compilando-a-classe-da-FEI-com-o-latexmk)).
+* Exemplo de Makefile [aqui](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki/Exemplo-de-Makefile-para-compilar-um-documento).
+* Exemplo usando o latexmk [aqui](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki/Compilando-a-classe-da-FEI-com-o-latexmk).
 
 ## Posso usar o Overleaf?
 
