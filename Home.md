@@ -3,30 +3,31 @@
 <!-- TOC -->
 
 - [FAQ para usuários](#faq-para-usuários)
-    - [Quem fez a classe da FEI?](#quem-fez-a-classe-da-fei)
-    - [A instituição tem algo a ver com o projeto?](#a-instituição-tem-algo-a-ver-com-o-projeto)
-    - [Eu usei a classe da FEI. Meu trabalho será aprovado?](#eu-usei-a-classe-da-fei-meu-trabalho-será-aprovado)
-    - [O que é LaTeX?](#o-que-é-latex)
-    - [Como instalo LaTeX?](#como-instalo-latex)
-    - [Como aprendo a programar em LaTeX?](#como-aprendo-a-programar-em-latex)
-    - [Instalei o LaTeX. Como uso a classe da FEI?](#instalei-o-latex-como-uso-a-classe-da-fei)
-        - [Instalando pelo gerenciador de pacotes do LaTeX](#instalando-pelo-gerenciador-de-pacotes-do-latex)
-        - [Instalando manualmente](#instalando-manualmente)
-        - [Depois de instalada...](#depois-de-instalada)
-    - [Tenho dúvidas sobre LaTeX. Onde posso resolvê-las?](#tenho-dúvidas-sobre-latex-onde-posso-resolvê-las)
-    - [Sei LaTeX, mas não sei usar a classe da FEI. Você me ajuda?](#sei-latex-mas-não-sei-usar-a-classe-da-fei-você-me-ajuda)
-    - [Não sei porque a classe formata essa coisa específica desse jeito. Você pode alterar?](#não-sei-porque-a-classe-formata-essa-coisa-específica-desse-jeito-você-pode-alterar)
-    - [Mas eu posso alterar?](#mas-eu-posso-alterar)
-    - [A alteração que eu fiz é útil. Posso compartilhar?](#a-alteração-que-eu-fiz-é-útil-posso-compartilhar)
-    - [Não consigo gerar citações/referências, o que faço?](#não-consigo-gerar-citaçõesreferências-o-que-faço)
-    - [Consigo gerar citações e referências, mas não sei quais comandos usar. O que faço?](#consigo-gerar-citações-e-referências-mas-não-sei-quais-comandos-usar-o-que-faço)
-    - [Não consigo referenciar algo desse jeito específico que somente eu necessito e mais ninguém. O que faço?](#não-consigo-referenciar-algo-desse-jeito-específico-que-somente-eu-necessito-e-mais-ninguém-o-que-faço)
-    - [Minhas referências estão erradas/mal formatadas. O que faço?](#minhas-referências-estão-erradasmal-formatadas-o-que-faço)
-    - [Meu documento não compila, falta uma coisa chamada perl.exe. O que faço?](#meu-documento-não-compila-falta-uma-coisa-chamada-perlexe-o-que-faço)
-    - [Qual editor de texto devo usar?](#qual-editor-de-texto-devo-usar)
-    - [Qual editor de texto devo usar *realmente*?](#qual-editor-de-texto-devo-usar-realmente)
-    - [Posso usar o Overleaf?](#posso-usar-o-overleaf)
-    - [Seção para a qual eu envio alunos que pedem para eu fazer o trabalho deles, para eles](#seção-para-a-qual-eu-envio-alunos-que-pedem-para-eu-fazer-o-trabalho-deles-para-eles)
+  - [Quem fez a classe da FEI?](#quem-fez-a-classe-da-fei)
+  - [A instituição tem algo a ver com o projeto?](#a-instituição-tem-algo-a-ver-com-o-projeto)
+  - [Eu usei a classe da FEI. Meu trabalho será aprovado?](#eu-usei-a-classe-da-fei-meu-trabalho-será-aprovado)
+  - [O que é LaTeX?](#o-que-é-latex)
+  - [Como instalo LaTeX?](#como-instalo-latex)
+  - [Como aprendo a programar em LaTeX?](#como-aprendo-a-programar-em-latex)
+  - [Instalei o LaTeX. Como uso a classe da FEI?](#instalei-o-latex-como-uso-a-classe-da-fei)
+    - [Instalando pelo gerenciador de pacotes do LaTeX](#instalando-pelo-gerenciador-de-pacotes-do-latex)
+    - [Instalando manualmente](#instalando-manualmente)
+    - [Depois de instalada...](#depois-de-instalada)
+  - [Tenho dúvidas sobre LaTeX. Onde posso resolvê-las?](#tenho-dúvidas-sobre-latex-onde-posso-resolvê-las)
+  - [Sei LaTeX, mas não sei usar a classe da FEI. Você me ajuda?](#sei-latex-mas-não-sei-usar-a-classe-da-fei-você-me-ajuda)
+  - [Não sei porque a classe formata essa coisa específica desse jeito. Você pode alterar?](#não-sei-porque-a-classe-formata-essa-coisa-específica-desse-jeito-você-pode-alterar)
+  - [Mas eu posso alterar?](#mas-eu-posso-alterar)
+  - [A alteração que eu fiz é útil. Posso compartilhar?](#a-alteração-que-eu-fiz-é-útil-posso-compartilhar)
+  - [Não consigo gerar citações/referências, o que faço?](#não-consigo-gerar-citaçõesreferências-o-que-faço)
+  - [Consigo gerar citações e referências, mas não sei quais comandos usar. O que faço?](#consigo-gerar-citações-e-referências-mas-não-sei-quais-comandos-usar-o-que-faço)
+  - [Não consigo referenciar algo desse jeito específico que somente eu necessito e mais ninguém. O que faço?](#não-consigo-referenciar-algo-desse-jeito-específico-que-somente-eu-necessito-e-mais-ninguém-o-que-faço)
+  - [Minhas referências estão erradas/mal formatadas. O que faço?](#minhas-referências-estão-erradasmal-formatadas-o-que-faço)
+  - [Meu documento não compila, falta uma coisa chamada perl.exe. O que faço?](#meu-documento-não-compila-falta-uma-coisa-chamada-perlexe-o-que-faço)
+  - [Qual editor de texto devo usar?](#qual-editor-de-texto-devo-usar)
+  - [Qual editor de texto devo usar *realmente*?](#qual-editor-de-texto-devo-usar-realmente)
+  - [Posso usar o Overleaf?](#posso-usar-o-overleaf)
+  - [Antes o Overleaf funcionava e agora não funciona mais. O que aconteceu?](#antes-o-overleaf-funcionava-e-agora-não-funciona-mais-o-que-aconteceu)
+  - [Seção para a qual eu envio alunos que pedem para eu fazer o trabalho deles, para eles](#seção-para-a-qual-eu-envio-alunos-que-pedem-para-eu-fazer-o-trabalho-deles-para-eles)
 
 <!-- /TOC -->
 
@@ -126,20 +127,22 @@ Primeiro, leia o manual. Depois, instale o Perl ([link para Windows](http://stra
 
 ## Qual editor de texto devo usar?
 
-[TeXStudio](https://www.texstudio.org/). Disponível para todos os sistemas operacionais. Aprenda a configurá-lo [aqui](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki/Configurando-o-TeXStudio-para-compilar-documentos-que-usam-a-classe-LaTeX-da-FEI).
+[TeXStudio](https://www.texstudio.org/). Disponível para todos os sistemas operacionais e [fácil de configurar](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki/Dicas-para-compilar-seu-documento#utilizando-o-texstudio).
 
 ## Qual editor de texto devo usar *realmente*?
 
 Qualquer um, contanto que saiba configurá-lo. Atualmente, eu recomendo o [Visual Studio Code](https://code.visualstudio.com/) e a extensão LaTeX-Tools. Apenas tenha certeza que sabe compilar o documento usando o terminal. 
 
-* Exemplo de Makefile [aqui](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki/Exemplo-de-Makefile-para-compilar-um-documento).
-* Exemplo usando o latexmk [aqui](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki/Compilando-a-classe-da-FEI-com-o-latexmk).
+* Exemplo utilizando um Makefile [aqui](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki/Dicas-para-compilar-seu-documento#utilizando-um-makefile).
+* Exemplo usando o latexmk [aqui](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki/Dicas-para-compilar-seu-documento#utilizando-o-latexmk).
 
 ## Posso usar o Overleaf?
 
 Sim. Para configurá-lo, baixe o zip da classe da FEI [neste link](https://github.com/douglasrizzo/Classe-Latex-FEI/releases/latest), faça upload dos arquivos `fei.cls`, `fei-template.tex` e `.latexmkrc` para um projeto do Overleaf e utilize o arquivo `fei-template.tex` como ponto de partida para seu documento. É possível mudar o nome do arquivo, _e.g._ para `documento.tex`
 
-Porém, esteja avisado que, se você fizer um trabalho de respeito (com muitas páginas e figuras), mais cedo ou mais tarde o Overleaf vai falhar-te e deixar-te na mão na hora que mais precisares.
+## Antes o Overleaf funcionava e agora não funciona mais. O que aconteceu?
+
+O site do Overleaf se recusa a compilar trabalhos que demoram muito tempo para compilar, ou exibir trabalhos com muitas páginas e muitas figuras. Não existe solução para isso.
 
 ## Seção para a qual eu envio alunos que pedem para eu fazer o trabalho deles, para eles
 
