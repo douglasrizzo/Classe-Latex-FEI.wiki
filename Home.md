@@ -131,10 +131,9 @@ Primeiro, leia o manual. Depois, instale o Perl ([link para Windows](http://stra
 
 ## Qual editor de texto devo usar *realmente*?
 
-Qualquer um, contanto que saiba configurá-lo. Atualmente, eu recomendo o [Visual Studio Code](https://code.visualstudio.com/) e a extensão LaTeX-Tools. Apenas tenha certeza que sabe compilar o documento usando o terminal. 
+Qualquer um, contanto que saiba configurá-lo. Atualmente, eu recomendo o [Visual Studio Code](https://code.visualstudio.com/). [Aqui está uma lista de extensões que eu uso.](https://douglasrizzo.com.br/configuring-vscode-for-latex/)
 
-* Exemplo utilizando um Makefile [aqui](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki/Dicas-para-compilar-seu-documento#utilizando-um-makefile).
-* Exemplo usando o latexmk [aqui](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki/Dicas-para-compilar-seu-documento#utilizando-o-latexmk).
+Dependendo do editor, será necessário configurar a compilação do PDF. Eu disponibilizo dicas de compilação [aqui](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki/Dicas-para-compilar-seu-documento).
 
 ## Posso usar o Overleaf?
 
