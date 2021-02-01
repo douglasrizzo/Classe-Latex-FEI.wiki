@@ -1,7 +1,7 @@
 ```
 NAME = documento
 
-$(NAME).pdf: $(NAME).dtx
+$(NAME).pdf:
 	pdflatex -recorder -interaction=nonstopmode $(NAME).tex
 	biber $(NAME).bcf
 	texindy $(NAME).idx
