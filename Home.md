@@ -36,7 +36,7 @@ Eu, um aluno de pós-graduação. Antes de mim, um aluno chamado Leonardo Anjole
 
 ## A instituição tem algo a ver com o projeto?
 
-Não. A classe não é um material oficial da instituição, mas a biblioteca está ciente que ela existe, auxiliou na sua criação tirando dúvidas e, atualmente, a classe alcançou um nível de maturidade no qual ela preenche todos os requisitos necessários para produzir um trabalho acadêmico de qualidade.
+Não. A classe não é um material oficial da instituição, mas a biblioteca está ciente que ela existe e me auxiliou tirando eventuais dúvidas de formatação que não eram cobertas pelo guia de formatação. Atualmente, a classe alcançou um nível de maturidade no qual ela preenche todos os requisitos necessários para produzir um trabalho acadêmico de qualidade.
 
 ## Eu usei a classe da FEI. Meu trabalho será aprovado?
 
@@ -50,7 +50,7 @@ https://pt.wikipedia.org/wiki/LaTeX
 
 * No Windows: [MikTeX](https://miktex.org/)
 * No Mac: [MacTeX](https://www.tug.org/mactex/)
-* No Linux: TeX Live (eu recomendo o uso deste [instalador via internet](https://tug.org/texlive/acquire-netinstall.html))
+* No Linux: [TeX Live](https://tug.org/texlive). Eu recomendo o uso do [instalador via internet](https://tug.org/texlive/acquire-netinstall.html). Não recomendo instalar pelo `apt-get`, `yum`, `pacman` ou afins, uma vez que essas versões estão sempre desatualizadas.
 
 ## Como aprendo a programar em LaTeX?
 
@@ -64,15 +64,13 @@ Primeiro, você precisa tê-la no seu computador.
 
 ### Instalando pelo gerenciador de pacotes do LaTeX
 
-- **Usuários de Windows/Mac:** o gerenciador de pacotes do MikTeX chama-se Package Manager. No MacTeX, ele se chama TeX Live Utility. Abra este programa, procure pela classe da FEI (chamada fei) e instale-na.
+- **Usuários de Windows/Mac:** o gerenciador de pacotes do MikTeX chama-se _Package Manager_. No MacTeX, ele se chama _TeX Live Utility_. Abra este programa, procure pela classe da FEI (chamada fei) e instale-na.
 
-- **Usuários de Linux:** se você instalou o LaTeX pelos repositórios oficiais da sua distribuição (i.e. usando `apt-get`, `yum`, `pacman` ou afins), este método não vai funcionar. Na verdade, é provável que sua versão do LaTeX esteja desatualizada, então recomendo instalar usando o método descrito anteriormente na página.
-
-  Caso contrário, encontre o aplicativo TeX Live Manager no seu computador (nos menus do sistema ou através do comando sudo tlmgr --gui) e instale a classe da FEI e suas dependências por ali.
+- **Usuários de Linux:** se você baixou e instalou o LaTeX usando o instalador disponível no site do TeX Live, procure pelo programa chamado _TeX Live Manager_ no seu computador (nos menus do sistema ou através do comando ` sudo tlmgr --gui`) e instale a classe da FEI e suas dependências por ali. Senão, instale manualmente como descrito abaixo.
 
 ### Instalando manualmente
 
-Baixe o zip da versão mais recente da classe [neste link](https://github.com/douglasrizzo/Classe-Latex-FEI/releases/latest) e copie o arquivo `fei.cls` para o diretório onde escreverá seu trabalho.
+Baixe o zip da versão mais recente da classe [neste link](https://github.com/douglasrizzo/Classe-Latex-FEI/releases/latest) e copie o arquivo `fei.cls` para o diretório onde está o arquivo `.tex` de seu trabalho.
 
 ### Depois de instalada...
 
