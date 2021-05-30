@@ -13,7 +13,7 @@
     - [Instalando pelo gerenciador de pacotes do LaTeX](#instalando-pelo-gerenciador-de-pacotes-do-latex)
     - [Instalando manualmente](#instalando-manualmente)
     - [Depois de instalada...](#depois-de-instalada)
-  - [Tenho dúvidas sobre LaTeX. Onde posso resolvê-las?](#tenho-dúvidas-sobre-latex-onde-posso-resolvê-las)
+  - [Tenho dúvidas sobre LaTeX. Onde posso saná-las?](#tenho-dúvidas-sobre-latex-onde-posso-saná-las)
   - [Sei LaTeX, mas não sei usar a classe da FEI. Você me ajuda?](#sei-latex-mas-não-sei-usar-a-classe-da-fei-você-me-ajuda)
   - [Não sei porque a classe formata essa coisa específica desse jeito. Você pode alterar?](#não-sei-porque-a-classe-formata-essa-coisa-específica-desse-jeito-você-pode-alterar)
   - [Mas eu posso alterar?](#mas-eu-posso-alterar)
@@ -21,12 +21,16 @@
   - [Não consigo gerar citações/referências, o que faço?](#não-consigo-gerar-citaçõesreferências-o-que-faço)
   - [Consigo gerar citações e referências, mas não sei quais comandos usar. O que faço?](#consigo-gerar-citações-e-referências-mas-não-sei-quais-comandos-usar-o-que-faço)
   - [Não consigo referenciar algo desse jeito específico que somente eu necessito e mais ninguém. O que faço?](#não-consigo-referenciar-algo-desse-jeito-específico-que-somente-eu-necessito-e-mais-ninguém-o-que-faço)
-  - [Minhas referências estão erradas/mal formatadas. O que faço?](#minhas-referências-estão-erradasmal-formatadas-o-que-faço)
+  - [Os nomes dos autores estão sendo impressos por extenso. O que faço?](#os-nomes-dos-autores-estão-sendo-impressos-por-extenso-o-que-faço)
+  - [Minhas citações e referências estão erradas por motivos crípticos que não consigo decifrar. O que faço?](#minhas-citações-e-referências-estão-erradas-por-motivos-crípticos-que-não-consigo-decifrar-o-que-faço)
+  - [Eu corrigi um problema mas, quando compilo meu documento, nada muda. O que faço?](#eu-corrigi-um-problema-mas-quando-compilo-meu-documento-nada-muda-o-que-faço)
   - [Meu documento não compila, falta uma coisa chamada perl.exe. O que faço?](#meu-documento-não-compila-falta-uma-coisa-chamada-perlexe-o-que-faço)
   - [Qual editor de texto devo usar?](#qual-editor-de-texto-devo-usar)
   - [Qual editor de texto devo usar *realmente*?](#qual-editor-de-texto-devo-usar-realmente)
   - [Posso usar o Overleaf?](#posso-usar-o-overleaf)
   - [Antes o Overleaf funcionava e agora não funciona mais. O que aconteceu?](#antes-o-overleaf-funcionava-e-agora-não-funciona-mais-o-que-aconteceu)
+  - [Qual gerenciador de referências devo usar?](#qual-gerenciador-de-referências-devo-usar)
+  - [Como insiro as referências no Zotero?](#como-insiro-as-referências-no-zotero)
   - [Oi, tudo bem?](#oi-tudo-bem)
   - [Oi, posso fazer uma pergunta?](#oi-posso-fazer-uma-pergunta)
   - [Seção para a qual eu envio alunos que pedem para eu fazer o trabalho deles, para eles](#seção-para-a-qual-eu-envio-alunos-que-pedem-para-eu-fazer-o-trabalho-deles-para-eles)
@@ -43,7 +47,7 @@ Não. A classe não é um material oficial da instituição, mas a biblioteca es
 
 ## Eu usei a classe da FEI. Meu trabalho será aprovado?
 
-Não necessariamente. Utilizar a classe da FEI não garante a aceitação automática do trabalho pela biblioteca. Mesmo usando a classe, é preciso tomar alguns cuidados com relação a como o trabalho é escrito. A maioria desses cuidados são mencionados no [manual da classe](http://mirrors.ctan.org/macros/latex/contrib/fei/fei.pdf).
+Não necessariamente. Utilizar a classe da FEI não garante a aceitação automática do trabalho pela biblioteca. É preciso tomar alguns cuidados com relação a como o trabalho é escrito (*i.e.* usar os comandos certos nos lugares certos). A maioria desses cuidados são mencionados no [manual da classe](http://mirrors.ctan.org/macros/latex/contrib/fei/fei.pdf).
 
 ## O que é LaTeX?
 
@@ -53,7 +57,7 @@ https://pt.wikipedia.org/wiki/LaTeX
 
 * No Windows: [MikTeX](https://miktex.org/)
 * No Mac: [MacTeX](https://www.tug.org/mactex/)
-* No Linux: [TeX Live](https://tug.org/texlive). Eu recomendo o uso do [instalador via internet](https://tug.org/texlive/acquire-netinstall.html). Não recomendo instalar pelo `apt-get`, `yum`, `pacman` ou afins, uma vez que essas versões estão sempre desatualizadas.
+* No Linux: [TeX Live](https://tug.org/texlive). Eu recomendo o uso do [instalador via internet](https://tug.org/texlive/acquire-netinstall.html). Não recomendo instalar pelo `apt-get`, `yum`, `pacman` ou afins, visto que essas versões estão sempre desatualizadas.
 
 ## Como aprendo a programar em LaTeX?
 
@@ -63,13 +67,13 @@ Recentemente, o site do Overleaf anda com bons tutoriais: https://www.overleaf.c
 
 ## Instalei o LaTeX. Como uso a classe da FEI?
 
-Primeiro, você precisa tê-la no seu computador.
+Se você compilou seu documento e uma mensagem de erro indicou que a classe não existe em seu computador, siga os passos a seguir para baixá-la.
 
 ### Instalando pelo gerenciador de pacotes do LaTeX
 
-- **Usuários de Windows/Mac:** o gerenciador de pacotes do MikTeX chama-se _Package Manager_. No MacTeX, ele se chama _TeX Live Utility_. Abra este programa, procure pela classe da FEI (chamada fei) e instale-na.
+- **Usuários de Windows/Mac:** o gerenciador de pacotes do MikTeX chama-se _Package Manager_. No MacTeX, ele se chama _TeX Live Utility_. Abra este programa, procure pela classe da FEI (chamada fei) e instale-na. No Windows também é possível instalar TeX Live. Caso tenha feito isso, siga as instruções abaixo para Linux.
 
-- **Usuários de Linux:** se você baixou e instalou o LaTeX usando o instalador disponível no site do TeX Live, procure pelo programa chamado _TeX Live Manager_ no seu computador (nos menus do sistema ou através do comando ` sudo tlmgr --gui`) e instale a classe da FEI e suas dependências por ali. Senão, instale manualmente como descrito abaixo.
+- **Usuários de Linux:** se você baixou e instalou o LaTeX usando o instalador disponível no site do TeX Live, procure pelo programa chamado _TeX Live Manager_ no seu computador (nos menus do sistema ou através do comando `tlmgr --gui`) e instale a classe da FEI e suas dependências por ali. Senão, instale manualmente como descrito abaixo.
 
 ### Instalando manualmente
 
@@ -77,9 +81,9 @@ Baixe o zip da versão mais recente da classe [neste link](https://github.com/do
 
 ### Depois de instalada...
 
-No mesmo zip mencionado anteriormente existe um template pronto para ser compilado utilizando a classe e alterado para os fins pessoais de cada um. O template também é disponibilizado no [CTAN](http://mirrors.ctan.org/macros/latex/contrib/fei/fei-template.tex).
+Se você usou uma instalação do LaTeX para encontrar a classe, baixe [este template](http://mirrors.ctan.org/macros/latex/contrib/fei/fei-template.tex) disponível no CTAN. Ele está pronto para ser compilado e alterado para os fins pessoais de cada um. Se você baixou o zip no GitHub, use um dos templates que vem com o zip. Se você é aventureiro e baixou o repositório, use um dos templates que esão na pasta raiz do repositório
 
-## Tenho dúvidas sobre LaTeX. Onde posso resolvê-las?
+## Tenho dúvidas sobre LaTeX. Onde posso saná-las?
 
 Para comandos gerais: https://en.wikibooks.org/wiki/LaTeX.
 
@@ -97,19 +101,19 @@ Se não está nos [guias de formatação da faculdade](https://portal.fei.edu.br
 
 ## Mas eu posso alterar?
 
-Sim. Você pode tentar criar novos comandos ou redefini-los dentro do seu próprio trabalho, ou alterar o conteúdo do arquivo `fei.cls` diretamente. Se você instalou a classe da FEI usando algum gerenciador de pacotes, vai precisar de uma cópia do arquivo `fei.cls` no seu diretório local. O arquivo `fei.dtx`, disponibilizado no GitHub, contém uma versão comentada do que cada comando faz.
+Sim. Você pode tentar criar novos comandos ou redefini-los dentro do seu próprio trabalho, ou alterar o conteúdo do arquivo `fei.cls` diretamente. Se você instalou a classe da FEI usando algum gerenciador de pacotes, vai precisar de uma cópia do arquivo `fei.cls` no diretório local do seu documento. O arquivo `fei.dtx`, disponibilizado no GitHub, contém uma versão comentada do que cada comando faz, que pode ser útil para quem quiser modificar a classe.
 
 ## A alteração que eu fiz é útil. Posso compartilhar?
 
-Contribuições para a classe da FEI podem ser feitas da mesma maneira que qualquer outro projeto no GitHub. Se você não sabe como, leia [isto](https://github.com/firstcontributions/first-contributions/blob/master/translations/README.pt_br.md).
+Sim. Faça um *fork* do repositório no GitHub e me mande um pull request. Se você não sabe como, leia [isto](https://github.com/firstcontributions/first-contributions/blob/master/translations/README.pt_br.md).
 
-Eu criei alguns testes que podem ser rodados através do comando `make tests`. Garanta que os testes passem, que os templates sejam compilados com sucesso e que o manual tenha sido atualizado de acordo para aumentar as chances da contribuição ser aceita.
+Antes de contribuir, recomendo criar um _issue_ no GitHub para discutir a contribuição e garantir que ela é correta e será útil para todos.
 
-Antes de contribuir, cogite criar um `issue` para discutir a contribuição e garantir que você não execute trabalho em vão.
+Eu criei alguns testes que podem ser rodados através do comando `make tests`. Antes de fazer o _merge_, precisamos garantir que os testes passem, que os templates sejam compilados com sucesso e que o manual reflita as mudanças realizadas.
 
 ## Não consigo gerar citações/referências, o que faço?
 
-O problema mais comum de todos os usuários é compilar seus trabalhos usando `bibtex`. A classe da FEI requer o uso do [`biber`](http://biblatex-biber.sourceforge.net/). Veja mais abaixo como configurar o TeXStudio para usar o `biber`.
+O problema mais comum de todos os usuários é compilar seus trabalhos usando `bibtex`. A classe da FEI nãousa o `bibtex`, ela usa o [`biber`](http://biblatex-biber.sourceforge.net/). Veja mais abaixo como configurar o TeXStudio para usar o `biber`.
 
 ## Consigo gerar citações e referências, mas não sei quais comandos usar. O que faço?
 
@@ -119,9 +123,30 @@ Para exemplos de comandos de citações disponíveis (`\cite`, `\textcite`, `\ap
 
 Crie seu próprio comando de citação usando os comandos pré-definidos pelo [biblatex-abnt](https://www.ctan.org/pkg/biblatex-abnt).
 
-## Minhas referências estão erradas/mal formatadas. O que faço?
+## Os nomes dos autores estão sendo impressos por extenso. O que faço?
 
-Corrija seu arquivo `.bib`. Garanta que o nome de um mesmo autor apareça **exatamente da mesma forma** em todas as entradas no arquivo `bib`.
+Garanta que o nome de um mesmo autor apareça **exatamente da mesma forma** em todas as entradas no arquivo `.bib`. Os nomes abaixo serão tomados pelo `biber` como pessoas distintas que precisam ser _desambiguadas_ e, por isso, vão ter seus nomes impressos por extenso.
+
+- José Da Silva
+- José da Silva
+- JOSÉ DA SILVA
+- J. da Silva
+- J. Silva
+- J. SILVA
+- José Silva
+- Jozé da Silva
+
+Isso também pode ocorrer quando você possui múltiplas obras do mesmo ano cujos autores possuem o mesmo sobrenome. Por exemplo, um trabalho de 2002 de José da Silva e outro de Jonas da Silva precisam ser desambiguados, então serão citados como (DA SILVA, José; 2002) e (DA SILVA, Jonas; 2002).
+
+## Minhas citações e referências estão erradas por motivos crípticos que não consigo decifrar. O que faço?
+
+Leia os erros e *warnings* e corrija-os. O compilador exibe a maioria dos erros relacionados às referências bibliográficas (entradas mal-formatadas, erradas, duplicadas, com informações faltando etc).
+
+Não crie seu arquivo `.bib` manualmente. Use um [gerenciador de referências](https://www.zotero.org/). Adicione as referências no programa e exporte-as em formato `.bib` para garantir que ele não possui problemas em seu formato.
+
+## Eu corrigi um problema mas, quando compilo meu documento, nada muda. O que faço?
+
+Apague todos os arquivos temporários na pasta do seu documento. Coisas com extensão `.acn .acr .alg .aux .bbl .bcf .blg .dtx .fdb_latexmk .fls .glo .gls .idx .ind .ins .loa .loe .lof .log .lot .mw .out .slg .slo .sls .toc .xdy`.
 
 ## Meu documento não compila, falta uma coisa chamada perl.exe. O que faço?
 
@@ -139,11 +164,25 @@ Dependendo do editor, será necessário configurar a compilação do PDF. Eu dis
 
 ## Posso usar o Overleaf?
 
-Sim. Para configurá-lo, baixe o zip da classe da FEI [neste link](https://github.com/douglasrizzo/Classe-Latex-FEI/releases/latest), faça upload dos arquivos `fei.cls`, `fei-template.tex` e `.latexmkrc` para um projeto do Overleaf e utilize o arquivo `fei-template.tex` como ponto de partida para seu documento. É possível mudar o nome do arquivo, _e.g._ para `documento.tex`
+Sim. Para configurá-lo, baixe o zip da classe da FEI [neste link](https://github.com/douglasrizzo/Classe-Latex-FEI/releases/latest), faça upload dos arquivos `fei.cls`, `fei-template.tex` e `.latexmkrc` para um projeto do Overleaf e utilize o arquivo `fei-template.tex` como ponto de partida para seu documento. É possível mudar o nome do arquivo, _e.g._ para `documento.tex`.
 
 ## Antes o Overleaf funcionava e agora não funciona mais. O que aconteceu?
 
-O site do Overleaf se recusa a compilar trabalhos que demoram muito tempo para compilar, ou exibir trabalhos com muitas páginas e muitas figuras. Não existe solução para isso.
+- **Motivo 1:** A classe da FEI tenta sempre ser compatível com a versão mais recente do TeX Live, a qual pode não ser a mesma que o Overleaf usa.
+
+- **Motivo 2:** O Overleaf se recusa a compilar trabalhos que demoram muito tempo para compilar, ou exibir trabalhos com muitas páginas, muitas figuras ou figuras muito pesadas (no sentido do arquivo da figura ser muito grande, em bits). Não existe solução para isso a não ser trabalhar em seções individuais do documento pelo Overleaf, comentando o resto, e depois baixar tudo para compilar a versão final localmente.
+
+## Qual gerenciador de referências devo usar?
+
+[Zotero](http://zotfile.com/). Recomendo usar o addon [Better BibTeX](https://retorque.re/zotero-better-bibtex/). Configure-o para exportar um arquivo no formato **Better BibLaTeX** e referencie-o no seu documento.
+
+## Como insiro as referências no Zotero?
+
+Evite inserir entradas manualmente. Tente inseri-las primeiro usando o DOI, ISBN, arXiv ID, ISSN etc do documento, na opção "Adicionar por identificador" (a varinha mágica).
+
+Uma opção pior é usar o _Zotero Connector_, o addon para navegador. Se você o fizer, garanta que o Zotero tenha salvo a entrada como um artigo e não uma página da web.
+
+Uma opção pior ainda é encontrar um BibTeX aleatório no Google Scholar. Lá tudo está sempre errado.
 
 ## Oi, tudo bem?
 
