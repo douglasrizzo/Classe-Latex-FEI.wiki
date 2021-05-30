@@ -142,7 +142,7 @@ Isso também pode ocorrer quando você possui múltiplas obras do mesmo ano cujo
 
 Leia os erros e *warnings* e corrija-os. O compilador exibe a maioria dos erros relacionados às referências bibliográficas (entradas mal-formatadas, erradas, duplicadas, com informações faltando etc).
 
-Não crie seu arquivo `.bib` manualmente. Use um [gerenciador de referências](https://www.zotero.org/). Adicione as referências no programa e exporte-as em formato `.bib` para garantir que ele não possui problemas em seu formato.
+Não crie seu arquivo `.bib` manualmente. [Use um gerenciador de referências](https://github.com/douglasrizzo/Classe-Latex-FEI/wiki#qual-gerenciador-de-refer%C3%AAncias-devo-usar). Adicione as referências no programa e exporte-as em formato `.bib` para garantir que ele não possui problemas em seu formato.
 
 ## Eu corrigi um problema mas, quando compilo meu documento, nada muda. O que faço?
 
