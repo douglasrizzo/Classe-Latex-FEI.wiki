@@ -113,7 +113,7 @@ Eu criei alguns testes que podem ser rodados através do comando `make tests`. A
 
 ## Não consigo gerar citações/referências, o que faço?
 
-O problema mais comum de todos os usuários é compilar seus trabalhos usando `bibtex`. A classe da FEI nãousa o `bibtex`, ela usa o [`biber`](http://biblatex-biber.sourceforge.net/). Veja mais abaixo como configurar o TeXStudio para usar o `biber`.
+O problema mais comum de todos os usuários é compilar seus trabalhos usando `bibtex`. A classe da FEI não usa o `bibtex`, ela usa o [`biber`](http://biblatex-biber.sourceforge.net/). Veja mais abaixo como configurar o TeXStudio para usar o `biber`.
 
 ## Consigo gerar citações e referências, mas não sei quais comandos usar. O que faço?
 
