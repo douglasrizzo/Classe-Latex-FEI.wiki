@@ -2,38 +2,37 @@
 
 <!-- TOC -->
 
-- [FAQ para usuários](#faq-para-usuários)
-  - [Quem fez a classe da FEI?](#quem-fez-a-classe-da-fei)
-  - [A instituição tem algo a ver com o projeto?](#a-instituição-tem-algo-a-ver-com-o-projeto)
-  - [Eu usei a classe da FEI. Meu trabalho será aprovado?](#eu-usei-a-classe-da-fei-meu-trabalho-será-aprovado)
-  - [O que é LaTeX?](#o-que-é-latex)
-  - [Como instalo LaTeX?](#como-instalo-latex)
-  - [Como aprendo a programar em LaTeX?](#como-aprendo-a-programar-em-latex)
-  - [Instalei o LaTeX. Como uso a classe da FEI?](#instalei-o-latex-como-uso-a-classe-da-fei)
+- [Quem fez a classe da FEI?](#quem-fez-a-classe-da-fei)
+- [A instituição tem algo a ver com o projeto?](#a-instituição-tem-algo-a-ver-com-o-projeto)
+- [Eu usei a classe da FEI. Meu trabalho será aprovado?](#eu-usei-a-classe-da-fei-meu-trabalho-será-aprovado)
+- [O que é LaTeX?](#o-que-é-latex)
+- [Como instalo LaTeX?](#como-instalo-latex)
+- [Como aprendo a programar em LaTeX?](#como-aprendo-a-programar-em-latex)
+- [Instalei o LaTeX. Como uso a classe da FEI?](#instalei-o-latex-como-uso-a-classe-da-fei)
     - [Instalando pelo gerenciador de pacotes do LaTeX](#instalando-pelo-gerenciador-de-pacotes-do-latex)
     - [Instalando manualmente](#instalando-manualmente)
     - [Depois de instalada...](#depois-de-instalada)
-  - [Tenho dúvidas sobre LaTeX. Onde posso saná-las?](#tenho-dúvidas-sobre-latex-onde-posso-saná-las)
-  - [Sei LaTeX, mas não sei usar a classe da FEI. Você me ajuda?](#sei-latex-mas-não-sei-usar-a-classe-da-fei-você-me-ajuda)
-  - [Não sei porque a classe formata essa coisa específica desse jeito. Você pode alterar?](#não-sei-porque-a-classe-formata-essa-coisa-específica-desse-jeito-você-pode-alterar)
-  - [Mas eu posso alterar?](#mas-eu-posso-alterar)
-  - [A alteração que eu fiz é útil. Posso compartilhar?](#a-alteração-que-eu-fiz-é-útil-posso-compartilhar)
-  - [Não consigo gerar citações/referências, o que faço?](#não-consigo-gerar-citaçõesreferências-o-que-faço)
-  - [Consigo gerar citações e referências, mas não sei quais comandos usar. O que faço?](#consigo-gerar-citações-e-referências-mas-não-sei-quais-comandos-usar-o-que-faço)
-  - [Não consigo referenciar algo desse jeito específico que somente eu necessito e mais ninguém. O que faço?](#não-consigo-referenciar-algo-desse-jeito-específico-que-somente-eu-necessito-e-mais-ninguém-o-que-faço)
-  - [Os nomes dos autores estão sendo impressos por extenso. O que faço?](#os-nomes-dos-autores-estão-sendo-impressos-por-extenso-o-que-faço)
-  - [Minhas citações e referências estão erradas por motivos crípticos que não consigo decifrar. O que faço?](#minhas-citações-e-referências-estão-erradas-por-motivos-crípticos-que-não-consigo-decifrar-o-que-faço)
-  - [Eu corrigi um problema mas, quando compilo meu documento, nada muda. O que faço?](#eu-corrigi-um-problema-mas-quando-compilo-meu-documento-nada-muda-o-que-faço)
-  - [Meu documento não compila, falta uma coisa chamada perl.exe. O que faço?](#meu-documento-não-compila-falta-uma-coisa-chamada-perlexe-o-que-faço)
-  - [Qual editor de texto devo usar?](#qual-editor-de-texto-devo-usar)
-  - [Qual editor de texto devo usar *realmente*?](#qual-editor-de-texto-devo-usar-realmente)
-  - [Posso usar o Overleaf?](#posso-usar-o-overleaf)
-  - [Antes o Overleaf funcionava e agora não funciona mais. O que aconteceu?](#antes-o-overleaf-funcionava-e-agora-não-funciona-mais-o-que-aconteceu)
-  - [Qual gerenciador de referências devo usar?](#qual-gerenciador-de-referências-devo-usar)
-  - [Como insiro as referências no Zotero?](#como-insiro-as-referências-no-zotero)
-  - [Oi, tudo bem?](#oi-tudo-bem)
-  - [Oi, posso fazer uma pergunta?](#oi-posso-fazer-uma-pergunta)
-  - [Seção para a qual eu envio alunos que pedem para eu fazer o trabalho deles, para eles](#seção-para-a-qual-eu-envio-alunos-que-pedem-para-eu-fazer-o-trabalho-deles-para-eles)
+- [Tenho dúvidas sobre LaTeX. Onde posso saná-las?](#tenho-dúvidas-sobre-latex-onde-posso-saná-las)
+- [Sei LaTeX, mas não sei usar a classe da FEI. Você me ajuda?](#sei-latex-mas-não-sei-usar-a-classe-da-fei-você-me-ajuda)
+- [Não sei porque a classe formata essa coisa específica desse jeito. Você pode alterar?](#não-sei-porque-a-classe-formata-essa-coisa-específica-desse-jeito-você-pode-alterar)
+- [Mas eu posso alterar?](#mas-eu-posso-alterar)
+- [A alteração que eu fiz é útil. Posso compartilhar?](#a-alteração-que-eu-fiz-é-útil-posso-compartilhar)
+- [Não consigo gerar citações/referências, o que faço?](#não-consigo-gerar-citaçõesreferências-o-que-faço)
+- [Consigo gerar citações e referências, mas não sei quais comandos usar. O que faço?](#consigo-gerar-citações-e-referências-mas-não-sei-quais-comandos-usar-o-que-faço)
+- [Não consigo referenciar algo desse jeito específico que somente eu necessito e mais ninguém. O que faço?](#não-consigo-referenciar-algo-desse-jeito-específico-que-somente-eu-necessito-e-mais-ninguém-o-que-faço)
+- [Os nomes dos autores estão sendo impressos por extenso. O que faço?](#os-nomes-dos-autores-estão-sendo-impressos-por-extenso-o-que-faço)
+- [Minhas citações e referências estão erradas por motivos crípticos que não consigo decifrar. O que faço?](#minhas-citações-e-referências-estão-erradas-por-motivos-crípticos-que-não-consigo-decifrar-o-que-faço)
+- [Eu corrigi um problema mas, quando compilo meu documento, nada muda. O que faço?](#eu-corrigi-um-problema-mas-quando-compilo-meu-documento-nada-muda-o-que-faço)
+- [Meu documento não compila, falta uma coisa chamada perl.exe. O que faço?](#meu-documento-não-compila-falta-uma-coisa-chamada-perlexe-o-que-faço)
+- [Qual editor de texto devo usar?](#qual-editor-de-texto-devo-usar)
+- [Qual editor de texto devo usar *realmente*?](#qual-editor-de-texto-devo-usar-realmente)
+- [Posso usar o Overleaf?](#posso-usar-o-overleaf)
+- [Antes o Overleaf funcionava e agora não funciona mais. O que aconteceu?](#antes-o-overleaf-funcionava-e-agora-não-funciona-mais-o-que-aconteceu)
+- [Qual gerenciador de referências devo usar?](#qual-gerenciador-de-referências-devo-usar)
+- [Como insiro as referências no Zotero?](#como-insiro-as-referências-no-zotero)
+- [Oi, tudo bem?](#oi-tudo-bem)
+- [Oi, posso fazer uma pergunta?](#oi-posso-fazer-uma-pergunta)
+- [Seção para a qual eu envio alunos que pedem para eu fazer o trabalho deles, para eles](#seção-para-a-qual-eu-envio-alunos-que-pedem-para-eu-fazer-o-trabalho-deles-para-eles)
 
 <!-- /TOC -->
 
@@ -43,11 +42,11 @@ Eu, durante meu mestrado e doutorado. Antes de mim, um aluno chamado Leonardo An
 
 ## A instituição tem algo a ver com o projeto?
 
-Não. A classe não é um material oficial da instituição, mas a biblioteca está ciente que ela existe e me auxiliou tirando eventuais dúvidas de formatação que não eram cobertas pelo guia de formatação. Atualmente, a classe alcançou um nível de maturidade no qual ela preenche todos os requisitos necessários para produzir um trabalho acadêmico de qualidade.
+Não. A classe não é um material oficial da instituição, mas a biblioteca está ciente que ela existe e me auxiliou tirando eventuais dúvidas de formatação que não eram cobertas pelos guias de formatação. Atualmente, a classe alcançou um nível de maturidade no qual ela preenche todos os requisitos necessários para produzir um trabalho acadêmico de qualidade.
 
 ## Eu usei a classe da FEI. Meu trabalho será aprovado?
 
-Não necessariamente. Utilizar a classe da FEI não garante a aceitação automática do trabalho pela biblioteca. É preciso tomar alguns cuidados com relação a como o trabalho é escrito (*i.e.* usar os comandos certos nos lugares certos). A maioria desses cuidados são mencionados no [manual da classe](http://mirrors.ctan.org/macros/latex/contrib/fei/fei.pdf).
+Não necessariamente. Utilizar a classe da FEI não garante a aceitação automática do trabalho. É preciso tomar diversos cuidados com relação a como o trabalho é escrito (*i.e.* usar os comandos certos nos lugares certos). A maioria desses cuidados são mencionados no [manual da classe](http://mirrors.ctan.org/macros/latex/contrib/fei/fei.pdf).
 
 ## O que é LaTeX?
 
@@ -150,7 +149,7 @@ Apague todos os arquivos temporários na pasta do seu documento. Coisas com exte
 
 ## Meu documento não compila, falta uma coisa chamada perl.exe. O que faço?
 
-Primeiro, leia o manual. Depois, instale o Perl ([link para Windows](http://strawberryperl.com/)).
+Instale o Perl ([link para Windows](http://strawberryperl.com/)).
 
 ## Qual editor de texto devo usar?
 
@@ -174,7 +173,7 @@ Sim. Para configurá-lo, baixe o zip da classe da FEI [neste link](https://githu
 
 ## Qual gerenciador de referências devo usar?
 
-[Zotero](http://zotfile.com/). Recomendo usar o addon [Better BibTeX](https://retorque.re/zotero-better-bibtex/). Configure-o para exportar um arquivo no formato **Better BibLaTeX** e referencie-o no seu documento.
+[Zotero](http://zotero.org/). Recomendo usar o addon [Better BibTeX](https://retorque.re/zotero-better-bibtex/). Configure-o para exportar um arquivo no formato **Better BibLaTeX** e referencie-o no seu documento.
 
 ## Como insiro as referências no Zotero?
 
